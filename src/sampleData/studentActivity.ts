@@ -1,0 +1,136 @@
+import type { BookmarkItem, LibraryEvent, ReadingHistoryItem } from '../types';
+
+export const SAMPLE_BOOKMARKS: BookmarkItem[] = [
+  {
+    id: 'bm-1',
+    bookId: 'book-101',
+    savedDate: '2026-11-18',
+    savedPage: 214,
+    note: 'Important dynamic programming recurrence examples for MCA Sem 3 midterm.',
+  },
+  {
+    id: 'bm-2',
+    bookId: 'book-102',
+    savedDate: '2026-11-20',
+    savedPage: 318,
+    note: 'Review B+ tree splitting steps and BCNF decomposition rules before lab viva.',
+  },
+  {
+    id: 'bm-3',
+    bookId: 'book-103',
+    savedDate: '2026-11-22',
+    savedPage: 146,
+    note: 'Reference chapter on multi-tenant schema isolation for final year project report.',
+  },
+];
+
+export const SAMPLE_READING_HISTORY: ReadingHistoryItem[] = [
+  {
+    id: 'hist-1',
+    bookId: 'book-103',
+    lastReadDate: '2026-11-24',
+    currentPage: 245,
+    totalPages: 518,
+    minutesSpent: 165,
+    status: 'In Progress',
+  },
+  {
+    id: 'hist-2',
+    bookId: 'book-101',
+    lastReadDate: '2026-11-22',
+    currentPage: 410,
+    totalPages: 742,
+    minutesSpent: 240,
+    status: 'In Progress',
+  },
+  {
+    id: 'hist-3',
+    bookId: 'book-108',
+    lastReadDate: '2026-11-15',
+    currentPage: 432,
+    totalPages: 432,
+    minutesSpent: 310,
+    status: 'Completed',
+  },
+  {
+    id: 'hist-4',
+    bookId: 'book-102',
+    lastReadDate: '2026-11-10',
+    currentPage: 684,
+    totalPages: 684,
+    minutesSpent: 420,
+    status: 'Completed',
+  },
+  {
+    id: 'hist-5',
+    bookId: 'book-104',
+    lastReadDate: '2026-10-29',
+    currentPage: 185,
+    totalPages: 610,
+    minutesSpent: 95,
+    status: 'In Progress',
+  },
+];
+
+export const SAMPLE_EVENTS: LibraryEvent[] = [
+  {
+    id: 'evt-1',
+    title: 'Academic Research Paper Writing & Citation Workshop',
+    category: 'Workshop',
+    date: '2026-12-04',
+    time: '11:00 AM – 01:00 PM',
+    venue: 'Seminar Hall B / Online Zoom Link',
+    tenantId: 'tenant-1',
+    tenantName: "St. Xavier's Institute of Technology",
+    organizer: 'Prof. Meera Deshmukh',
+    summary:
+      'Practical orientation for MCA and M.Tech students on IEEE citation format, avoiding plagiarism, and organizing e-library bibliographies.',
+    rsvpCount: 68,
+    isInterested: true,
+  },
+  {
+    id: 'evt-2',
+    title: 'Semester 3 MCA Question Bank & Reference E-Books Added',
+    category: 'Exam Resource',
+    date: '2026-11-28',
+    time: 'All Day',
+    venue: 'Digital Library Portal',
+    tenantId: 'tenant-1',
+    tenantName: "St. Xavier's Institute of Technology",
+    organizer: 'Department of Computer Applications',
+    summary:
+      'Updated textbooks for Cloud Computing, Advanced DBMS, and Algorithm Design are now indexed in the college catalog for end-semester preparation.',
+    rsvpCount: 112,
+    isInterested: false,
+  },
+  {
+    id: 'evt-3',
+    title: 'National Seminar on Multi-Tenant Cloud Systems in Education',
+    category: 'Seminar',
+    date: '2026-12-12',
+    time: '02:30 PM – 04:30 PM',
+    venue: 'Main Auditorium (Hybrid)',
+    tenantId: 'platform',
+    tenantName: 'All Partner Colleges',
+    organizer: 'EduLibrary Platform Office',
+    summary:
+      'Inter-college faculty and student seminar discussing scalable digital libraries, institutional repository standards, and open educational resources.',
+    rsvpCount: 215,
+    isInterested: false,
+  },
+  {
+    id: 'evt-4',
+    title: 'Scheduled Portal Maintenance Window — Sunday Morning',
+    category: 'Notice',
+    date: '2026-12-06',
+    time: '06:00 AM – 07:30 AM',
+    venue: 'Platform-wide Notice',
+    tenantId: 'platform',
+    tenantName: 'All Partner Colleges',
+    organizer: 'EduLibrary Operations Team',
+    summary:
+      'Routine index maintenance will occur during early Sunday hours. Reading progress sync and book uploads may briefly pause.',
+    rsvpCount: 19,
+    isInterested: false,
+  },
+];

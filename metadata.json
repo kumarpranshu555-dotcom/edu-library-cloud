@@ -1,0 +1,6 @@
+{
+  "name": "EduLibrary Cloud",
+  "description": "Cloud-Based Multi-Tenant Digital Library Platform for Colleges, Librarians, and Students",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
